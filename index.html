@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    div {
+        text-align: center;
+        background-color: #e2138f;
+        padding: 20px;
+        border: 4px solid #f200ff;
+        box-sizing: border-box;
+        width: 45%;
+        margin: auto;
+        margin-top: 5%;
+        border-radius: 9px;
+    }
+    input[type="text"],
+    input[type="email"],
+    textarea {
+        width: 80%;
+        padding: 10px;
+        margin: 10px;
+        border: 2px solid #f200ff;
+        border-radius: 5px;
+        box-sizing: border-box;
+    }
+    label{
+        font-family: 'Arial', sans-serif;
+        font-size: 1.2em;
+    }    
+    input[type="submit"],
+    input[type="reset"]{
+        background-color:rgb(99, 205, 169);
+        width: 100%;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        padding: 2.5%;
+        border-radius: 5px;
+        border:none;
+        cursor:pointer;
+    }
+    </style>
+<body bgcolor="darkorchid">
+<span>    
+    <div>
+        <header>
+            <h1 style = "font-family: cursive;"> CONTACT US </h1>
+            <p style = "font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">For any queries, feel free to reach out to us!</p>
+        </header>
+        <hr>
+        <main>
+            <section>
+                <form>
+                    <label for = "name">Name*:
+                        <input type="text" id="name" name="name" required placeholder="Avani Sharma">
+                    </label>
+                    <br> <br>
+                    <label for = "email">Email:
+                        <input type="email" id="email" name = "email" placeholder="xyz@email.com">
+                    </label>
+                    <br><br> 
+                    <label for="subject">Subject*:
+                        <input type = "text" id="subject" name = "subject" placeholder="your subject here" required> 
+                    </label>
+                    <br><br>
+                    <label for="message">Message*:
+                        <textarea id = "message" name = "message" rows = 10 cols = 30 placeholder = "Type your message here..." required>
+                        </textarea>
+                    </label> 
+                    <br><br>
+                    <input type="submit" value="Send" onclick = "alert('Message sent successfully!')">
+                    <br><br>
+                    <input type="reset" value="Reset">  
+                </form>
+            </section>
+        </main> 
+        <hr>
+        <footer>
+            <nav>
+                <a href="https://shamansudheerrai.github.io/Shaman-Website-Main/">Home</a>
+            </nav>    
+        </footer>
+    </div>
+</span>     
+</body>
+</html>
